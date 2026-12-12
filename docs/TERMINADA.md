@@ -15,8 +15,8 @@
 - Ofrecer cada explicación, ejercicio y control en español e inglés mediante las dos rutas enlazadas.
 - Incluir un ejercicio original copiable y una prueba de finalización por episodio, navegación entre
   episodios, progreso guardado localmente y selector de tema.
-- En el episodio de voz, distinguir la conversación por voz de ChatGPT del dictado local con Háblame,
-  explicar cuándo el texto sí sale del equipo y enlazar la historia publicada y la web del producto.
+- En el episodio de voz, distinguir la conversación por voz del dictado,
+  contar que Háblame es un proyecto aparcado y enlazar la historia publicada, sin enlace de producto.
 - Enlazar como profundización únicamente documentación oficial actual de OpenAI; no enlazar ni
   distribuir PDF, vídeos, prompts, certificados o materiales de terceros.
 - Servir una portada social 1200×630 coherente con el curso, con fuentes incrustadas.

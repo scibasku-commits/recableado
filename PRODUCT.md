@@ -25,9 +25,9 @@ El sitio es bilingüe en español e inglés y está construido con Astro. La ent
 ## Capabilities and Constraints
 
 - AI Costa contiene ocho episodios autónomos, progreso guardado en el navegador, ejercicios copiables y enlaces de profundización.
-- En el episodio de voz se diferencia la conversación en ChatGPT del dictado local con Háblame: el audio del dictado puede permanecer en el ordenador, pero cualquier texto enviado después a ChatGPT sí sale del equipo.
+- En el episodio de voz se diferencia la conversación por voz del dictado. Háblame y Ricordo son proyectos aparcados: no se venden ni se enlazan sus webs.
 - No se publican cambios ni se realizan acciones externas sin autorización expresa de Giora.
-- Las afirmaciones sobre Háblame deben verificarse en su web vigente y en el artículo que documenta cómo se construyó.
+- Las afirmaciones sobre Háblame se basan en el artículo que documenta cómo se construyó.
 
 ## Brand Commitments
 

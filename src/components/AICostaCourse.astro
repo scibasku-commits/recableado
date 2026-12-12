@@ -8,8 +8,6 @@ interface VoiceCaseStudy {
   builderNote: string;
   storyLabel: string;
   storyUrl: string;
-  productLabel: string;
-  productUrl: string;
 }
 
 interface CourseModule {
@@ -133,22 +131,20 @@ const modules: CourseModule[] = es ? [
     links: [{ label: 'Voz en ChatGPT', href: 'https://learn.chatgpt.com/docs/features/voice' }],
     caseStudy: {
       label: 'Dos formas de trabajar por voz',
-      title: 'Conversar con ChatGPT. Dictar con Háblame.',
+      title: 'Conversar y dictar con la IA.',
       ways: [
         {
           title: 'ChatGPT por voz',
           text: 'Mantienes una conversación con la IA: piensas en voz alta, recibes preguntas y corriges el rumbo. La conversación utiliza el servicio de ChatGPT.',
         },
         {
-          title: 'Háblame, en local',
-          text: 'Mantienes una tecla pulsada, hablas y el texto aparece donde tengas el cursor. El audio del dictado se procesa en tu PC o Mac. Si después envías ese texto a ChatGPT, el texto sí sale del equipo.',
+          title: 'Dictado por voz',
+          text: 'Hablas y la voz se convierte en texto que puedes revisar antes de enviarlo.',
         },
       ],
-      builderNote: 'Yo construí Háblame con ayuda de la IA sin escribir el código desde cero. Partí de Handy, un proyecto abierto con licencia MIT. Yo decidí el nombre, la privacidad, el funcionamiento y las pruebas; la IA ayudó a planificar, transformar y revisar. La lección no es «la IA hace aplicaciones»: hablar, decidir y comprobar también es construir.',
+      builderNote: 'Yo construí mi propia app de dictado, Háblame, con ayuda de la IA y sin escribir el código desde cero. Partí de Handy, un proyecto abierto con licencia MIT. Hoy es un proyecto aparcado: la IA hace ese trabajo de una manera más práctica, sencilla y gratuita. La lección sigue valiendo: hablar, decidir y comprobar también es construir.',
       storyLabel: 'Leer cómo construí Háblame',
       storyUrl: '/blog/033-hablame-mi-app-de-dictado/',
-      productLabel: 'Ver Háblame',
-      productUrl: 'https://hablame.blog/',
     },
   },
   {
@@ -236,22 +232,20 @@ const modules: CourseModule[] = es ? [
     links: [{ label: 'Voice in ChatGPT', href: 'https://learn.chatgpt.com/docs/features/voice' }],
     caseStudy: {
       label: 'Two ways to work by voice',
-      title: 'Talk with ChatGPT. Dictate with Háblame.',
+      title: 'Talk and dictate with AI.',
       ways: [
         {
           title: 'ChatGPT voice',
           text: 'You have a conversation with AI: think out loud, receive questions and correct course. The conversation uses the ChatGPT service.',
         },
         {
-          title: 'Háblame, on your computer',
-          text: 'Hold a key, speak and the text appears wherever your cursor is. Dictation audio is processed on your PC or Mac. If you later send that text to ChatGPT, the text does leave your computer.',
+          title: 'Voice dictation',
+          text: 'You speak and your voice becomes text you can review before sending.',
         },
       ],
-      builderNote: 'I built Háblame with AI assistance without writing the code from scratch. I started from Handy, an open-source project under the MIT licence. I decided the name, privacy, behaviour and tests; AI helped plan, transform and review. The lesson is not “AI makes apps”: speaking, deciding and checking are also ways of building.',
+      builderNote: 'I built my own dictation app, Háblame, with AI assistance and without writing the code from scratch. I started from Handy, an open-source project under the MIT licence. Today it is a parked project: AI now does that job more practically, more simply and for free. The lesson still holds: speaking, deciding and checking are also ways of building.',
       storyLabel: 'Read how I built Háblame',
       storyUrl: '/en/blog/033-i-built-my-own-dictation-app/',
-      productLabel: 'See Háblame',
-      productUrl: 'https://hablame.blog/en/',
     },
   },
   {
@@ -532,7 +526,6 @@ const modules: CourseModule[] = es ? [
                     <p>{module.caseStudy.builderNote}</p>
                     <div class="case-links">
                       <a class="case-link" href={module.caseStudy.storyUrl}>{module.caseStudy.storyLabel} →</a>
-                      <a class="case-link" href={module.caseStudy.productUrl} target="_blank" rel="noopener noreferrer">{module.caseStudy.productLabel} ↗</a>
                     </div>
                   </div>
                 </section>
