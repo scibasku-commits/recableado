@@ -37,11 +37,7 @@ requireText(component, /route: 'Episode'/, 'nombre episodio en inglés');
 requireText(component, /Índice de episodios/, 'índice de episodios');
 requireText(component, /Episode guide/, 'índice inglés de episodios');
 requireText(component, /Conversar y dictar con la IA\./, 'comparación conversar y dictar');
-requireText(component, /Partí de Handy, un proyecto abierto con licencia MIT\./, 'procedencia abierta de Háblame');
-requireText(component, /storyUrl: '\/blog\/033-hablame-mi-app-de-dictado\/'/, 'artículo español de Háblame');
-requireText(component, /storyUrl: '\/en\/blog\/033-i-built-my-own-dictation-app\/'/, 'artículo inglés de Háblame');
-if (/hablame\.blog|ricordo\.blog/.test(component)) fail('Háblame y Ricordo están aparcados: sin enlaces de producto');
-requireText(component, /Hoy es un proyecto aparcado/, 'aviso de proyecto aparcado');
+if (/hablame|h[áa]blame|ricordo/i.test(component)) fail('Háblame y Ricordo están retirados: ni menciones ni enlaces');
 
 for (const topic of [
   'Empieza con una conversación real', 'Piensa y trabaja por voz', 'Encarga trabajo, no pidas magia',
@@ -105,4 +101,4 @@ requireText(astroConfig, /sitemap\(\{ filter: page => page !== 'https:\/\/recabl
 requireText(designSystem, /# Design System: Recableado[\s\S]*## Do's and Don'ts/, 'documentación del sistema visual');
 if (designSidecar.schemaVersion !== 2) fail('El sidecar de diseño debe usar schemaVersion 2');
 
-console.log('AI_COSTA_OK · Aprende ES/EN · 8 episodios por idioma · Háblame aparcado · 8 copias por idioma · solo OpenAI en profundización · progreso local · logotipo local · Umami · OG 1200x630');
+console.log('AI_COSTA_OK · Aprende ES/EN · 8 episodios por idioma · sin apps retiradas · 8 copias por idioma · solo OpenAI en profundización · progreso local · logotipo local · Umami · OG 1200x630');

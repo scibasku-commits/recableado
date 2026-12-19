@@ -21,6 +21,10 @@ export default defineConfig({
 		},
 	},
 	redirects: {
+		'/blog/033-hablame-mi-app-de-dictado/': { status: 301, destination: '/blog/' },
+		'/en/blog/033-i-built-my-own-dictation-app/': { status: 301, destination: '/en/blog/' },
+		'/blog/037-ricordo-mi-segundo-cerebro/': { status: 301, destination: '/blog/' },
+		'/en/blog/037-ricordo-my-second-brain/': { status: 301, destination: '/en/blog/' },
 		'/sitemap.xml': {
 			status: 301,
 			destination: '/sitemap-index.xml',

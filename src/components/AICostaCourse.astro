@@ -5,9 +5,6 @@ interface VoiceCaseStudy {
   label: string;
   title: string;
   ways: Array<{ title: string; text: string }>;
-  builderNote: string;
-  storyLabel: string;
-  storyUrl: string;
 }
 
 interface CourseModule {
@@ -142,9 +139,6 @@ const modules: CourseModule[] = es ? [
           text: 'Hablas y la voz se convierte en texto que puedes revisar antes de enviarlo.',
         },
       ],
-      builderNote: 'Yo construí mi propia app de dictado, Háblame, con ayuda de la IA y sin escribir el código desde cero. Partí de Handy, un proyecto abierto con licencia MIT. Hoy es un proyecto aparcado: la IA hace ese trabajo de una manera más práctica, sencilla y gratuita. La lección sigue valiendo: hablar, decidir y comprobar también es construir.',
-      storyLabel: 'Leer cómo construí Háblame',
-      storyUrl: '/blog/033-hablame-mi-app-de-dictado/',
     },
   },
   {
@@ -243,9 +237,6 @@ const modules: CourseModule[] = es ? [
           text: 'You speak and your voice becomes text you can review before sending.',
         },
       ],
-      builderNote: 'I built my own dictation app, Háblame, with AI assistance and without writing the code from scratch. I started from Handy, an open-source project under the MIT licence. Today it is a parked project: AI now does that job more practically, more simply and for free. The lesson still holds: speaking, deciding and checking are also ways of building.',
-      storyLabel: 'Read how I built Háblame',
-      storyUrl: '/en/blog/033-i-built-my-own-dictation-app/',
     },
   },
   {
@@ -416,11 +407,7 @@ const modules: CourseModule[] = es ? [
     .voice-way strong{display:block;font:700 1.08rem/1.25 var(--display);color:var(--blue);margin-bottom:8px}
     :root[data-theme='dark'] .voice-way strong{color:var(--cyan)}
     .voice-way p{font-size:.96rem;line-height:1.6;margin:0}
-    .builder-note{padding:24px clamp(20px,4vw,34px);border-top:1px solid var(--gold);background:var(--line)}
     :root[data-theme='dark'] .builder-note{background:var(--navy)}
-    .builder-note p{margin:0;max-width:72ch}
-    .case-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px}
-    .case-link{min-height:44px;display:inline-flex;align-items:center;font:700 13px/1.3 var(--display);color:var(--blue);text-underline-offset:.3em}
     :root[data-theme='dark'] .case-link{color:var(--cyan)}
     .prompt{background:var(--blue);color:var(--white);border:1px solid var(--gold);border-radius:14px;overflow:hidden;margin-top:16px}
     .prompt-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border-bottom:1px solid rgba(212,175,55,.5)}
@@ -521,12 +508,6 @@ const modules: CourseModule[] = es ? [
                     {module.caseStudy.ways.map((way) => (
                       <div class="voice-way"><strong>{way.title}</strong><p>{way.text}</p></div>
                     ))}
-                  </div>
-                  <div class="builder-note">
-                    <p>{module.caseStudy.builderNote}</p>
-                    <div class="case-links">
-                      <a class="case-link" href={module.caseStudy.storyUrl}>{module.caseStudy.storyLabel} →</a>
-                    </div>
                   </div>
                 </section>
               )}

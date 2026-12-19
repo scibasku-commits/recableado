@@ -25,9 +25,8 @@ El sitio es bilingüe en español e inglés y está construido con Astro. La ent
 ## Capabilities and Constraints
 
 - AI Costa contiene ocho episodios autónomos, progreso guardado en el navegador, ejercicios copiables y enlaces de profundización.
-- En el episodio de voz se diferencia la conversación por voz del dictado. Háblame y Ricordo son proyectos aparcados: no se venden ni se enlazan sus webs.
+- En el episodio de voz se diferencia la conversación por voz del dictado. Háblame y Ricordo están retirados (Giora, 19-dic-2026): ni se mencionan ni se enlazan.
 - No se publican cambios ni se realizan acciones externas sin autorización expresa de Giora.
-- Las afirmaciones sobre Háblame se basan en el artículo que documenta cómo se construyó.
 
 ## Brand Commitments
 
@@ -35,7 +34,6 @@ Voz directa, autobiográfica y comprensible, con escenas reales, humor cuando co
 
 ## Evidence on Hand
 
-- `src/content/blog/es/033-hablame-mi-app-de-dictado.mdx` y su traducción inglesa documentan el origen de Háblame, la base abierta Handy y el trabajo de decisión, planificación y revisión con IA.
 - `src/pages/ejercicios.astro` y `src/pages/en/exercises.astro` contienen las pruebas del aprendizaje previo.
 - `src/pages/cheatsheet.astro` y `src/pages/en/cheatsheet.astro` contienen la guía de consulta rápida.
 
