@@ -4,11 +4,16 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "prebuild": "node scripts/generate-og-images.mjs --force",
+    "prebuild": "node scripts/generar-catalogo-mcp.mjs && node scripts/generate-og-images.mjs --force",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "og": "node scripts/generate-og-images.mjs"
+    "og": "node scripts/generate-og-images.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/generar-catalogo-mcp.mjs --check",
+    "mcp": "node scripts/generar-catalogo-mcp.mjs",
+    "mcp:catalogo": "node scripts/generar-catalogo-mcp.mjs",
+    "mcp:check": "node scripts/generar-catalogo-mcp.mjs --check"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.13",
